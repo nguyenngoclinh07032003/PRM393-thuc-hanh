@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "year": 1999,
+    "genre": "Programming"
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "genre": "Programming"
+  },
+  {
+    "id": 3,
+    "title": "Design Patterns",
+    "author": "Gang of Four",
+    "year": 1994,
+    "genre": "Software Engineering"
+  },
+  {
+    "id": 4,
+    "title": "Flutter Complete Reference",
+    "author": "Alberto Miola",
+    "year": 2021,
+    "genre": "Mobile Development"
+  },
+  {
+    "id": 5,
+    "title": "Dart Programming",
+    "author": "Moises Belchin",
+    "year": 2022,
+    "genre": "Programming"
+  }
+]
